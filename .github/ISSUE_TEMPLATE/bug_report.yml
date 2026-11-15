@@ -12,7 +12,7 @@ body:
     attributes:
       label: Vois Studio version
       description: Open the About window of Vois Studio to see the version.
-      placeholder: "2.6.2"
+      placeholder: "2.6.3"
     validations:
       required: true
   - type: dropdown
